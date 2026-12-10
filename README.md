@@ -14,6 +14,8 @@ Alcance según la minuta del 2/12/2026: Web Messaging, bot tradicional, Predicti
 | `docs/01-diseno-bot.md` | Árbol del bot ES/EN listo para armar en Architect |
 | `docs/02-predictive-engagement.md` | Segmentos, outcome y action maps |
 | `docs/03-guion-demo.md` | Guion de la demo y preguntas probables |
+| `docs/04-knowledge.md` | Knowledge ES/EN: cómo cargarla y conectarla al bot |
+| `kb/ocasa-ls-kb.json`, `kb/cargar_kb.py` | Artículos de la knowledge y script de carga por API |
 
 ## Puesta en marcha
 

@@ -12,7 +12,7 @@ Referencia: minuta del 2/12/2026 (Fabián Anderle).
 Messenger Deployment "OCASA LS – Demo"
    └─ Inbound Message Flow "LS_Web_Inbound"
         ├─ Get Participant Data: ls_idioma, ls_pagina, ls_servicio, ls_origen   (los manda la web con Database.set)
-        ├─ Set Language: ls_idioma (default es-AR / en-US)
+        ├─ Set Language: ls_idioma (es-US / en-US, igual que las knowledge bases)
         ├─ Call Digital Bot Flow "LS_Bot_Bienvenida"
         └─ Según Exit Reason del bot:
              ├─ "lead_capturado"  → Data Action (registro del lead) → mensaje de cierre → Disconnect
@@ -20,7 +20,7 @@ Messenger Deployment "OCASA LS – Demo"
              └─ error / timeout  → mensaje genérico → Disconnect
 ```
 
-- **Digital Bot Flow** con dos idiomas soportados (es-AR, en-US). Los textos se cargan en ambos idiomas dentro del mismo flujo.
+- **Digital Bot Flow** con dos idiomas soportados (es-US, en-US), cada uno con su knowledge base asociada (ver [04-knowledge.md](04-knowledge.md)). Los textos se cargan en ambos idiomas dentro del mismo flujo.
 - **Variables que llegan desde la web** (custom attributes de mensajería, ver `assets/site.js`):
 
 | Atributo | Valores | Uso en el bot |
@@ -73,6 +73,7 @@ Saludo según `ls_pagina`:
 | Conocer soluciones | Explore solutions | N3 |
 | Hablar con un experto / cotizar | Talk to an expert / get a quote | N4 |
 | Ya soy cliente | I'm already a customer | N5 |
+| Tengo otra pregunta | I have another question | N6 |
 
 Si `ls_pagina = contact` se puede saltar directo a N4.
 
@@ -122,6 +123,20 @@ Mismos campos que el formulario actual de /contacto, más dos de calificación o
 > → Volver a N2 o terminar.
 
 ---
+
+### N6 – Pregunta libre con knowledge
+
+> **ES:** Escribí tu pregunta y te respondo con la información de OCASA Life Sciences.
+> **EN:** Type your question and I'll answer with OCASA Life Sciences information.
+
+- Acción **Ask for Intent** con la knowledge del idioma activa (ver [04-knowledge.md](04-knowledge.md)).
+- Si encuentra un artículo, lo muestra y pregunta: "¿Te sirvió? / Did this help?"
+  - Sí → "¿Algo más?" (botones: Otra pregunta → N6 · Hablar con un experto → N4 · Terminar)
+  - No → ofrecer N4 (hablar con un experto).
+- Si no encuentra respuesta → "No tengo esa información, pero un experto te puede ayudar" → N4.
+- Si el artículo es de la categoría *Envíos personales* (B2C), cerrar con exit reason `b2c`.
+
+También se puede usar N6 como destino de "Otra consulta" en N1, en lugar de N1b: si el visitante pregunta por su paquete, la knowledge le responde con el link de seguimiento sin seguir el árbol.
 
 ## 3. Registro del lead (sin agentes en Fase 1)
 

@@ -1,0 +1,593 @@
+{
+  "_meta": {
+    "fuente": "https://ocasa.com/life-sciences/es/ (Inicio, Nosotros, Red, Contacto y las 4 páginas de servicio), relevado el 10/12/2026",
+    "nota": "Contenido redactado por Interaxa a partir del sitio público. Validar con OCASA (Mariano Caballero) antes de usar en producción.",
+    "bloques": "p = párrafo · ul = lista · link = {text, url}"
+  },
+  "knowledgeBases": [
+    {
+      "key": "es",
+      "name": "OCASA Life Sciences - ES",
+      "description": "Base de conocimiento del asistente web de OCASA Life Sciences (español).",
+      "language": "es-US",
+      "categories": {
+        "about": "Sobre OCASA Life Sciences",
+        "services": "Servicios",
+        "network": "Red y cobertura",
+        "contact": "Contacto y cotizaciones",
+        "b2c": "Envíos personales y otras consultas"
+      },
+      "articles": [
+        {
+          "id": "about-what",
+          "category": "about",
+          "title": "¿Qué es OCASA Life Sciences?",
+          "alternatives": ["Qué hace OCASA Life Sciences", "Quiénes son", "A qué se dedica OCASA", "Contame sobre la empresa", "Qué es OCASA"],
+          "body": [
+            {"p": "OCASA Life Sciences es la unidad de OCASA especializada en soluciones logísticas para la industria farmacéutica y de ciencias de la vida. La compañía tiene más de 40 años de trayectoria."},
+            {"p": "Sus servicios acompañan todas las etapas del proceso clínico y de la cadena de suministro de salud, con soluciones a medida para cada cliente y un enfoque centrado en el paciente, que OCASA llama youCentric."},
+            {"link": {"text": "Conocé más sobre OCASA Life Sciences", "url": "https://ocasa.com/life-sciences/es/nosotros"}}
+          ]
+        },
+        {
+          "id": "about-purpose",
+          "category": "about",
+          "title": "Propósito, misión y visión de OCASA Life Sciences",
+          "alternatives": ["Cuál es la misión de OCASA", "Cuál es la visión", "Propósito de la empresa"],
+          "body": [
+            {"p": "Propósito: impactar positivamente en la vida de las personas, brindando soluciones cuándo y dónde las necesiten."},
+            {"p": "Misión: proveer y desarrollar soluciones eficientes para mejorar la vida de las personas."},
+            {"p": "Visión: ser una compañía líder a nivel global en la industria de Life Sciences, implementando soluciones centradas en el paciente."}
+          ]
+        },
+        {
+          "id": "about-why",
+          "category": "about",
+          "title": "¿Por qué elegir OCASA Life Sciences?",
+          "alternatives": ["Por qué trabajar con OCASA", "Qué los diferencia", "Ventajas de OCASA", "Por qué los eligen sus clientes"],
+          "body": [
+            {"p": "Los clientes eligen a OCASA Life Sciences por:"},
+            {"ul": [
+              "Compañía familiar, con relaciones de largo plazo basadas en la confianza.",
+              "Innovación: nuevas ideas y soluciones que dan ventaja competitiva.",
+              "Enfoque youCentric: el cliente y el paciente en el centro de la operación.",
+              "Calidad certificada: servicios avalados por normas internacionales reconocidas.",
+              "Compromiso con soluciones especializadas.",
+              "Red global con estructura propia en LATAM, USA, Europa y Asia."
+            ]}
+          ]
+        },
+        {
+          "id": "about-numbers",
+          "category": "about",
+          "title": "OCASA Life Sciences en números",
+          "alternatives": ["Cuántas sucursales tienen", "Cuántos empleados tiene OCASA", "Cuántos depósitos GxP tienen", "Hace cuántos años existe OCASA", "Tamaño de la empresa"],
+          "body": [
+            {"ul": [
+              "Más de 80 sucursales.",
+              "Más de 40 depósitos GxP.",
+              "Más de 3100 colaboradores.",
+              "Más de 40 años de experiencia."
+            ]}
+          ]
+        },
+        {
+          "id": "about-values",
+          "category": "about",
+          "title": "Valores de OCASA Life Sciences",
+          "alternatives": ["Cuáles son sus valores", "Valores de la empresa", "Sostenibilidad en OCASA"],
+          "body": [
+            {"p": "Los valores de OCASA Life Sciences son: equipos comprometidos, innovación, adaptabilidad, resiliencia, excelencia, agilidad, eficiencia y sostenibilidad."},
+            {"p": "En sostenibilidad, la compañía integra prácticas responsables para reducir su impacto ambiental y social a largo plazo."}
+          ]
+        },
+        {
+          "id": "svc-overview",
+          "category": "services",
+          "title": "¿Qué servicios ofrece OCASA Life Sciences?",
+          "alternatives": ["Qué servicios tienen", "Qué soluciones ofrecen", "Líneas de servicio", "En qué me pueden ayudar", "Catálogo de servicios"],
+          "body": [
+            {"p": "OCASA Life Sciences ofrece cuatro líneas de servicio:"},
+            {"ul": [
+              "Clinical Logistics Services: muestras biológicas, biorepositorio, kits de laboratorio y comercio exterior para estudios clínicos.",
+              "Clinical Supplies Depot Solutions (GxP): almacenamiento y gestión de suministros clínicos en depósitos propios.",
+              "Patient Care: logística crítica para pacientes, terapias celulares y génicas, y atención domiciliaria.",
+              "Medtech / Pharma Services: almacenamiento, preparación de pedidos y distribución para tecnología médica y farma comercial."
+            ]},
+            {"p": "Si querés, puedo ponerte en contacto con un experto para el servicio que te interese."}
+          ]
+        },
+        {
+          "id": "svc-clinical",
+          "category": "services",
+          "title": "Clinical Logistics Services (logística para estudios clínicos)",
+          "alternatives": ["Logística para ensayos clínicos", "Servicios para estudios clínicos", "Logística clínica", "Trabajan con CROs", "Clinical logistics"],
+          "body": [
+            {"p": "Clinical Logistics Services brinda gestión integral de muestras biológicas y capacidades de biorepositorio, en línea con las regulaciones internacionales. También incluye el envío de kits de laboratorio a sus destinos, cuidando la integridad de cada muestra y cada kit durante todo el recorrido."},
+            {"p": "Soluciones especializadas:"},
+            {"ul": [
+              "Global Bio Kit Assembly",
+              "Global Bio Kit Distribution Services",
+              "Biological Sample Collection & Distribution Services",
+              "Customs Brokerage Services",
+              "Importer of Record (IoR) Solutions",
+              "Active & Passive Shipping Solutions",
+              "Consultancy"
+            ]},
+            {"link": {"text": "Ver Clinical Logistics Services", "url": "https://ocasa.com/life-sciences/es/servicios-clinica-logistica"}}
+          ]
+        },
+        {
+          "id": "svc-kits",
+          "category": "services",
+          "title": "Armado y distribución de kits de laboratorio",
+          "alternatives": ["Arman kits de laboratorio", "Distribución de kits", "Envío de kits a centros de investigación", "Bio kits"],
+          "body": [
+            {"p": "Sí. OCASA Life Sciences arma y distribuye kits de laboratorio para estudios clínicos (Global Bio Kit Assembly y Global Bio Kit Distribution Services), con entrega segura de materiales críticos a cada destino."},
+            {"p": "Para cotizar, contanos el estudio, los países y la cantidad estimada de centros."}
+          ]
+        },
+        {
+          "id": "svc-samples",
+          "category": "services",
+          "title": "Muestras biológicas y biorepositorio",
+          "alternatives": ["Retiro de muestras biológicas", "Transporte de muestras", "Biorepositorio", "Almacenan muestras biológicas", "Envío de muestras a laboratorio central"],
+          "body": [
+            {"p": "OCASA Life Sciences ofrece recolección y distribución de muestras biológicas (Biological Sample Collection & Distribution Services) y capacidades de biorepositorio, de acuerdo con las regulaciones internacionales."},
+            {"p": "Para el almacenamiento de material biológico también existe el servicio BioStorage, dentro de Clinical Supplies Depot Solutions (GxP)."}
+          ]
+        },
+        {
+          "id": "svc-customs",
+          "category": "services",
+          "title": "Importación, despacho aduanero e Importer of Record",
+          "alternatives": ["Hacen despacho de aduana", "Importer of record", "IoR", "Importación de medicación de estudio", "Comercio exterior", "Trámites de importación"],
+          "body": [
+            {"p": "Sí. Dentro de Clinical Logistics Services, OCASA ofrece Customs Brokerage Services (despacho aduanero) e Importer of Record (IoR) Solutions, para que los materiales del estudio ingresen a cada país cumpliendo los requisitos regulatorios."},
+            {"p": "Los servicios regulatorios y de QP (Qualified Person) forman parte de Clinical Supplies Depot Solutions (GxP)."}
+          ]
+        },
+        {
+          "id": "svc-gxp",
+          "category": "services",
+          "title": "Clinical Supplies Depot Solutions (GxP)",
+          "alternatives": ["Depósito GxP", "Almacenamiento de suministros clínicos", "Depot para estudios clínicos", "Gestión de suministros clínicos", "Warehouse GxP"],
+          "body": [
+            {"p": "Con depósitos, logística y transporte propios en las Américas, Europa y Asia, OCASA gestiona y almacena suministros clínicos para la industria biofarmacéutica durante toda la investigación y el desarrollo."},
+            {"p": "Soluciones especializadas:"},
+            {"ul": [
+              "Clinical Supplies Management Services",
+              "Temperature Controlled Storage",
+              "Packaging & Labeling (diseño de empaque y etiquetado, serialización)",
+              "Clinical Drug Supply Services (IMP)",
+              "Comparator Sourcing y Ancillaries Sourcing",
+              "Passive Packaging Solution",
+              "BioStorage",
+              "QP Services / Regulatory",
+              "Returns, Reconciliation & Destruction Services",
+              "Medical Devices"
+            ]},
+            {"link": {"text": "Ver Clinical Supplies Depot Solutions (GxP)", "url": "https://ocasa.com/life-sciences/es/soluciones-suministro-clinico-deposito"}}
+          ]
+        },
+        {
+          "id": "svc-imp",
+          "category": "services",
+          "title": "Medicación de estudio (IMP), comparadores y auxiliares",
+          "alternatives": ["Gestionan medicación de estudio", "IMP", "Comparator sourcing", "Consiguen comparadores", "Destrucción de medicación", "Devoluciones y reconciliación"],
+          "body": [
+            {"p": "OCASA Life Sciences gestiona la medicación de estudio (Clinical Drug Supply Services – IMP), la búsqueda y compra de comparadores y materiales auxiliares (Comparator y Ancillaries Sourcing), y las devoluciones, la reconciliación y la destrucción al cierre del estudio."},
+            {"p": "Estos servicios forman parte de Clinical Supplies Depot Solutions (GxP)."}
+          ]
+        },
+        {
+          "id": "svc-temperature",
+          "category": "services",
+          "title": "Temperatura controlada y cadena de frío",
+          "alternatives": ["Tienen cadena de frío", "Transporte refrigerado", "Almacenamiento refrigerado", "Productos termolábiles", "Envíos con temperatura controlada"],
+          "body": [
+            {"p": "Sí. OCASA Life Sciences ofrece almacenamiento con temperatura controlada (Temperature Controlled Storage y WH Storage Temp Controlled), embalajes pasivos (Passive Packaging Solution) y soluciones de envío activas y pasivas (Active & Passive Shipping Solutions)."},
+            {"p": "Los rangos de temperatura y el embalaje se definen según cada producto. Un experto puede asesorarte para tu caso."}
+          ]
+        },
+        {
+          "id": "svc-patient",
+          "category": "services",
+          "title": "Patient Care (logística para pacientes)",
+          "alternatives": ["Servicios para pacientes", "Logística para pacientes", "Atención al paciente", "Patient care"],
+          "body": [
+            {"p": "Patient Care reúne servicios de logística crítica y sensible a los tiempos para pacientes y proveedores de atención médica, con coordinación integral de la atención."},
+            {"p": "Soluciones especializadas:"},
+            {"ul": [
+              "Cell & Gene Supply Chain Services",
+              "Cell & Gene Control Center",
+              "DTP / DFP (envíos directos al paciente y desde el paciente)",
+              "Home Healthcare Services",
+              "Sharps & Bio Waste Management",
+              "Patient Control Services",
+              "Patient transportation",
+              "Nursing"
+            ]},
+            {"link": {"text": "Ver Patient Care", "url": "https://ocasa.com/life-sciences/es/atencion-al-paciente"}}
+          ]
+        },
+        {
+          "id": "svc-cellgene",
+          "category": "services",
+          "title": "Terapias celulares y génicas (Cell & Gene)",
+          "alternatives": ["Terapias celulares", "Terapia génica", "Cell and gene", "CAR-T", "Logística de terapias avanzadas"],
+          "body": [
+            {"p": "OCASA Life Sciences ofrece Cell & Gene Supply Chain Services y un Cell & Gene Control Center para coordinar la cadena de suministro de terapias celulares y génicas, donde los tiempos son críticos."},
+            {"p": "Estos servicios forman parte de Patient Care."}
+          ]
+        },
+        {
+          "id": "svc-home",
+          "category": "services",
+          "title": "Envíos directos al paciente y atención domiciliaria",
+          "alternatives": ["Direct to patient", "DTP", "Entregan medicación en el domicilio del paciente", "Home healthcare", "Enfermería domiciliaria", "Traslado de pacientes"],
+          "body": [
+            {"p": "Sí. Dentro de Patient Care, OCASA ofrece envíos directos al paciente y desde el paciente (DTP / DFP), servicios de atención domiciliaria (Home Healthcare Services), enfermería, traslado de pacientes y gestión de residuos biológicos y punzocortantes."},
+            {"p": "Estos servicios se contratan entre empresas: laboratorios, patrocinadores de estudios o proveedores de salud."}
+          ]
+        },
+        {
+          "id": "svc-medtech",
+          "category": "services",
+          "title": "Medtech / Pharma Services",
+          "alternatives": ["Logística para dispositivos médicos", "Distribución farmacéutica", "Logística farma comercial", "Medtech", "Pick and pack"],
+          "body": [
+            {"p": "Medtech / Pharma Services brinda soluciones logísticas para tecnología médica y farmacéutica comercial, con experiencia en compliance y regulaciones."},
+            {"p": "Soluciones especializadas:"},
+            {"ul": [
+              "WH Storage (Temp Controlled)",
+              "Shipment Preparation Pick & Pack",
+              "Local & Intl Distribution",
+              "Home Healthcare Pack & Label"
+            ]},
+            {"link": {"text": "Ver Medtech / Pharma Services", "url": "https://ocasa.com/life-sciences/es/servicios-farmaceuticos-medtech"}}
+          ]
+        },
+        {
+          "id": "svc-consultancy",
+          "category": "services",
+          "title": "Consultoría logística para estudios clínicos",
+          "alternatives": ["Ofrecen consultoría", "Asesoramiento logístico", "Me pueden asesorar para un estudio"],
+          "body": [
+            {"p": "Sí. Clinical Logistics Services incluye un servicio de consultoría (Consultancy) para planificar la logística de estudios clínicos."},
+            {"p": "Si querés, te pongo en contacto con un experto para conversar sobre tu proyecto."}
+          ]
+        },
+        {
+          "id": "net-countries",
+          "category": "network",
+          "title": "¿En qué países opera OCASA Life Sciences?",
+          "alternatives": ["En qué países están", "Operan en mi país", "Tienen presencia en México", "Dónde tienen oficinas", "Cobertura geográfica", "Red OCASA"],
+          "body": [
+            {"p": "OCASA tiene estructura propia en LATAM, USA, Europa y Asia. Según su mapa de red, opera en:"},
+            {"ul": [
+              "América: Argentina, Brasil, Chile, Colombia, México, Perú, Uruguay y Estados Unidos.",
+              "Europa: Bélgica y España.",
+              "Asia: India."
+            ]},
+            {"p": "Para destinos fuera de esta lista, consultá con un experto el alcance de la red global."},
+            {"link": {"text": "Ver la Red OCASA", "url": "https://ocasa.com/life-sciences/es/red"}}
+          ]
+        },
+        {
+          "id": "contact-quote",
+          "category": "contact",
+          "title": "¿Cómo pido una cotización o hablo con un experto?",
+          "alternatives": ["Quiero una cotización", "Cuánto cuesta", "Precio del servicio", "Hablar con un vendedor", "Contactar al área comercial", "Quiero que me llamen"],
+          "body": [
+            {"p": "Podés dejar tu consulta en esta misma conversación y un experto de OCASA Life Sciences se va a contactar con vos. Los precios dependen de cada operación, por eso se cotizan a medida."},
+            {"p": "Te vamos a pedir:"},
+            {"ul": ["Servicio de interés", "Breve descripción de la necesidad", "País", "Empresa", "Nombre, email y teléfono"]},
+            {"link": {"text": "También podés usar el formulario de contacto", "url": "https://ocasa.com/life-sciences/es/contacto"}}
+          ]
+        },
+        {
+          "id": "contact-jobs",
+          "category": "contact",
+          "title": "Quiero trabajar en OCASA",
+          "alternatives": ["Búsquedas laborales", "Enviar CV", "Trabajá con nosotros", "Empleo en OCASA"],
+          "body": [
+            {"p": "Las búsquedas laborales de OCASA se publican en su portal de empleo."},
+            {"link": {"text": "Trabajá con nosotros", "url": "https://ocasa.factorialhr.com/"}}
+          ]
+        },
+        {
+          "id": "contact-news",
+          "category": "contact",
+          "title": "Noticias y eventos de OCASA Life Sciences",
+          "alternatives": ["Novedades", "En qué eventos participan", "Noticias"],
+          "body": [
+            {"p": "OCASA Life Sciences participa en eventos de la industria de investigación clínica y logística farmacéutica en América, Europa y Estados Unidos. Las novedades se publican en la sección Noticias."},
+            {"link": {"text": "Ver Noticias", "url": "https://ocasa.com/life-sciences/es/noticias"}}
+          ]
+        },
+        {
+          "id": "b2c-tracking",
+          "category": "b2c",
+          "title": "¿Cómo sigo mi envío?",
+          "alternatives": ["Dónde está mi paquete", "Seguimiento de envío", "Rastrear un envío", "Número de guía", "Tracking", "Cuándo llega mi pedido"],
+          "body": [
+            {"p": "Podés seguir tu envío con el número de guía en el sitio de seguimiento de OCASA."},
+            {"link": {"text": "Sigue tu envío", "url": "https://tracking.ocasa.com/TrackingClient"}}
+          ]
+        },
+        {
+          "id": "b2c-personal",
+          "category": "b2c",
+          "title": "Consultas o reclamos por un envío personal",
+          "alternatives": ["Tengo un reclamo", "No me llegó el paquete", "Quiero hacer un reclamo", "Cambiar dirección de entrega", "Consulta por una entrega", "Retirar un paquete en sucursal"],
+          "body": [
+            {"p": "Este canal es para empresas de la industria farmacéutica y de ciencias de la vida. Para consultas sobre envíos personales, primero revisá el estado de tu envío en el sitio de seguimiento."},
+            {"link": {"text": "Sigue tu envío", "url": "https://tracking.ocasa.com/TrackingClient"}},
+            {"p": "Para otros temas de envíos personales, ingresá al sitio general de OCASA."},
+            {"link": {"text": "OCASA", "url": "https://www.ocasa.com"}}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "en",
+      "name": "OCASA Life Sciences - EN",
+      "description": "Knowledge base for the OCASA Life Sciences web assistant (English).",
+      "language": "en-US",
+      "categories": {
+        "about": "About OCASA Life Sciences",
+        "services": "Services",
+        "network": "Network and coverage",
+        "contact": "Contact and quotes",
+        "b2c": "Personal shipments and other questions"
+      },
+      "articles": [
+        {
+          "id": "about-what", "category": "about",
+          "title": "What is OCASA Life Sciences?",
+          "alternatives": ["What does OCASA Life Sciences do", "Who are you", "Tell me about the company", "What is OCASA"],
+          "body": [
+            {"p": "OCASA Life Sciences is OCASA's unit specialized in logistics solutions for the pharmaceutical and life sciences industry. The company has more than 40 years of experience."},
+            {"p": "Its services cover every stage of the clinical process and the healthcare supply chain, with tailored solutions for each customer and a patient-centric approach OCASA calls youCentric."},
+            {"link": {"text": "Learn more about OCASA Life Sciences", "url": "https://ocasa.com/life-sciences/en/nosotros"}}
+          ]
+        },
+        {
+          "id": "about-purpose", "category": "about",
+          "title": "OCASA Life Sciences purpose, mission and vision",
+          "alternatives": ["What is OCASA's mission", "What is the vision", "Company purpose"],
+          "body": [
+            {"p": "Purpose: to positively impact people's lives by providing solutions when and where they are needed."},
+            {"p": "Mission: to provide and develop efficient solutions that improve people's lives."},
+            {"p": "Vision: to be a global leader in the Life Sciences industry, delivering patient-centric solutions."}
+          ]
+        },
+        {
+          "id": "about-why", "category": "about",
+          "title": "Why choose OCASA Life Sciences?",
+          "alternatives": ["Why work with OCASA", "What makes you different", "OCASA advantages", "Why customers choose you"],
+          "body": [
+            {"p": "Customers choose OCASA Life Sciences for:"},
+            {"ul": [
+              "A family company that builds long-term relationships based on trust.",
+              "Innovation: new ideas and solutions that create a competitive advantage.",
+              "A youCentric approach: customers and patients at the center of operations.",
+              "Certified quality: services backed by recognized international standards.",
+              "Commitment to specialized solutions.",
+              "A global network with its own structure in LATAM, USA, Europe and Asia."
+            ]}
+          ]
+        },
+        {
+          "id": "about-numbers", "category": "about",
+          "title": "OCASA Life Sciences in numbers",
+          "alternatives": ["How many branches do you have", "How many employees", "How many GxP warehouses", "How long has OCASA been around", "Company size"],
+          "body": [
+            {"ul": ["More than 80 branches.", "More than 40 GxP warehouses.", "More than 3,100 employees.", "More than 40 years of experience."]}
+          ]
+        },
+        {
+          "id": "about-values", "category": "about",
+          "title": "OCASA Life Sciences values",
+          "alternatives": ["What are your values", "Company values", "Sustainability at OCASA"],
+          "body": [
+            {"p": "OCASA Life Sciences values are: committed teams, innovation, adaptability, resilience, excellence, agility, efficiency and sustainability."},
+            {"p": "On sustainability, the company adopts responsible practices to reduce its long-term environmental and social impact."}
+          ]
+        },
+        {
+          "id": "svc-overview", "category": "services",
+          "title": "What services does OCASA Life Sciences offer?",
+          "alternatives": ["What services do you have", "What solutions do you offer", "Service lines", "How can you help me"],
+          "body": [
+            {"p": "OCASA Life Sciences offers four service lines:"},
+            {"ul": [
+              "Clinical Logistics Services: biological samples, biorepository, lab kits and trade compliance for clinical studies.",
+              "Clinical Supplies Depot Solutions (GxP): storage and management of clinical supplies in our own warehouses.",
+              "Patient Care: critical logistics for patients, cell & gene therapies and home healthcare.",
+              "Medtech / Pharma Services: storage, order preparation and distribution for medical technology and commercial pharma."
+            ]},
+            {"p": "If you like, I can connect you with an expert for the service you are interested in."}
+          ]
+        },
+        {
+          "id": "svc-clinical", "category": "services",
+          "title": "Clinical Logistics Services",
+          "alternatives": ["Clinical trial logistics", "Services for clinical studies", "Do you work with CROs", "Clinical logistics"],
+          "body": [
+            {"p": "Clinical Logistics Services provides end-to-end biological sample management and biorepository capabilities aligned with international regulations, plus lab kit shipping that protects the integrity of every sample and kit along the way."},
+            {"p": "Specialized solutions:"},
+            {"ul": ["Global Bio Kit Assembly", "Global Bio Kit Distribution Services", "Biological Sample Collection & Distribution Services", "Customs Brokerage Services", "Importer of Record (IoR) Solutions", "Active & Passive Shipping Solutions", "Consultancy"]},
+            {"link": {"text": "See Clinical Logistics Services", "url": "https://ocasa.com/life-sciences/en/servicios-clinica-logistica"}}
+          ]
+        },
+        {
+          "id": "svc-kits", "category": "services",
+          "title": "Lab kit assembly and distribution",
+          "alternatives": ["Do you assemble lab kits", "Kit distribution", "Shipping kits to investigator sites", "Bio kits"],
+          "body": [
+            {"p": "Yes. OCASA Life Sciences assembles and distributes lab kits for clinical studies (Global Bio Kit Assembly and Global Bio Kit Distribution Services), delivering critical materials safely to each destination."},
+            {"p": "To get a quote, tell us about the study, the countries and the estimated number of sites."}
+          ]
+        },
+        {
+          "id": "svc-samples", "category": "services",
+          "title": "Biological samples and biorepository",
+          "alternatives": ["Biological sample pick-up", "Sample transport", "Biorepository", "Do you store biological samples", "Shipping samples to a central lab"],
+          "body": [
+            {"p": "OCASA Life Sciences offers biological sample collection and distribution (Biological Sample Collection & Distribution Services) and biorepository capabilities in line with international regulations."},
+            {"p": "Storage of biological material is also available through BioStorage, part of Clinical Supplies Depot Solutions (GxP)."}
+          ]
+        },
+        {
+          "id": "svc-customs", "category": "services",
+          "title": "Import, customs brokerage and Importer of Record",
+          "alternatives": ["Do you handle customs", "Importer of record", "IoR", "Importing investigational products", "Trade compliance"],
+          "body": [
+            {"p": "Yes. Within Clinical Logistics Services, OCASA offers Customs Brokerage Services and Importer of Record (IoR) Solutions so study materials enter each country in compliance with regulatory requirements."},
+            {"p": "Regulatory and QP (Qualified Person) services are part of Clinical Supplies Depot Solutions (GxP)."}
+          ]
+        },
+        {
+          "id": "svc-gxp", "category": "services",
+          "title": "Clinical Supplies Depot Solutions (GxP)",
+          "alternatives": ["GxP depot", "Clinical supplies storage", "Depot for clinical trials", "Clinical supplies management", "GxP warehouse"],
+          "body": [
+            {"p": "With its own warehouses, logistics and transport across the Americas, Europe and Asia, OCASA manages and stores clinical supplies for the biopharma industry throughout research and development."},
+            {"p": "Specialized solutions:"},
+            {"ul": ["Clinical Supplies Management Services", "Temperature Controlled Storage", "Packaging & Labeling (pack & label design, serialization)", "Clinical Drug Supply Services (IMP)", "Comparator Sourcing and Ancillaries Sourcing", "Passive Packaging Solution", "BioStorage", "QP Services / Regulatory", "Returns, Reconciliation & Destruction Services", "Medical Devices"]},
+            {"link": {"text": "See Clinical Supplies Depot Solutions (GxP)", "url": "https://ocasa.com/life-sciences/en/soluciones-suministro-clinico-deposito"}}
+          ]
+        },
+        {
+          "id": "svc-imp", "category": "services",
+          "title": "Investigational products (IMP), comparators and ancillaries",
+          "alternatives": ["Do you manage investigational products", "IMP", "Comparator sourcing", "Drug destruction", "Returns and reconciliation"],
+          "body": [
+            {"p": "OCASA Life Sciences manages investigational products (Clinical Drug Supply Services – IMP), sources comparators and ancillary supplies, and handles returns, reconciliation and destruction at study close."},
+            {"p": "These services are part of Clinical Supplies Depot Solutions (GxP)."}
+          ]
+        },
+        {
+          "id": "svc-temperature", "category": "services",
+          "title": "Temperature control and cold chain",
+          "alternatives": ["Do you have cold chain", "Refrigerated transport", "Refrigerated storage", "Temperature-sensitive products", "Temperature-controlled shipping"],
+          "body": [
+            {"p": "Yes. OCASA Life Sciences offers temperature-controlled storage (Temperature Controlled Storage and WH Storage Temp Controlled), passive packaging (Passive Packaging Solution) and active and passive shipping solutions."},
+            {"p": "Temperature ranges and packaging are defined for each product. An expert can advise you on your case."}
+          ]
+        },
+        {
+          "id": "svc-patient", "category": "services",
+          "title": "Patient Care",
+          "alternatives": ["Services for patients", "Patient logistics", "Patient care"],
+          "body": [
+            {"p": "Patient Care covers critical, time-sensitive logistics for patients and healthcare providers, with end-to-end care coordination."},
+            {"p": "Specialized solutions:"},
+            {"ul": ["Cell & Gene Supply Chain Services", "Cell & Gene Control Center", "DTP / DFP (direct-to-patient and direct-from-patient)", "Home Healthcare Services", "Sharps & Bio Waste Management", "Patient Control Services", "Patient transportation", "Nursing"]},
+            {"link": {"text": "See Patient Care", "url": "https://ocasa.com/life-sciences/en/atencion-al-paciente"}}
+          ]
+        },
+        {
+          "id": "svc-cellgene", "category": "services",
+          "title": "Cell and gene therapies",
+          "alternatives": ["Cell therapy", "Gene therapy", "Cell and gene", "CAR-T", "Advanced therapy logistics"],
+          "body": [
+            {"p": "OCASA Life Sciences offers Cell & Gene Supply Chain Services and a Cell & Gene Control Center to coordinate the time-critical supply chain of cell and gene therapies."},
+            {"p": "These services are part of Patient Care."}
+          ]
+        },
+        {
+          "id": "svc-home", "category": "services",
+          "title": "Direct-to-patient shipments and home healthcare",
+          "alternatives": ["Direct to patient", "DTP", "Do you deliver medication to patients' homes", "Home healthcare", "Home nursing", "Patient transportation"],
+          "body": [
+            {"p": "Yes. Within Patient Care, OCASA offers direct-to-patient and direct-from-patient shipments (DTP / DFP), home healthcare services, nursing, patient transportation and sharps and bio waste management."},
+            {"p": "These services are contracted business to business: laboratories, study sponsors or healthcare providers."}
+          ]
+        },
+        {
+          "id": "svc-medtech", "category": "services",
+          "title": "Medtech / Pharma Services",
+          "alternatives": ["Medical device logistics", "Pharmaceutical distribution", "Commercial pharma logistics", "Medtech", "Pick and pack"],
+          "body": [
+            {"p": "Medtech / Pharma Services provides logistics for medical technology and commercial pharma, backed by compliance and regulatory expertise."},
+            {"p": "Specialized solutions:"},
+            {"ul": ["WH Storage (Temp Controlled)", "Shipment Preparation Pick & Pack", "Local & Intl Distribution", "Home Healthcare Pack & Label"]},
+            {"link": {"text": "See Medtech / Pharma Services", "url": "https://ocasa.com/life-sciences/en/servicios-farmaceuticos-medtech"}}
+          ]
+        },
+        {
+          "id": "svc-consultancy", "category": "services",
+          "title": "Clinical trial logistics consultancy",
+          "alternatives": ["Do you offer consulting", "Logistics advice", "Can you advise me on a study"],
+          "body": [
+            {"p": "Yes. Clinical Logistics Services includes Consultancy to help plan clinical study logistics."},
+            {"p": "If you like, I can connect you with an expert to discuss your project."}
+          ]
+        },
+        {
+          "id": "net-countries", "category": "network",
+          "title": "Which countries does OCASA Life Sciences operate in?",
+          "alternatives": ["Which countries are you in", "Do you operate in my country", "Do you have presence in Mexico", "Where are your offices", "Geographic coverage", "OCASA network"],
+          "body": [
+            {"p": "OCASA has its own structure in LATAM, USA, Europe and Asia. According to its network map, it operates in:"},
+            {"ul": ["Americas: Argentina, Brazil, Chile, Colombia, Mexico, Peru, Uruguay and the United States.", "Europe: Belgium and Spain.", "Asia: India."]},
+            {"p": "For destinations outside this list, ask an expert about the reach of the global network."},
+            {"link": {"text": "See the OCASA network", "url": "https://ocasa.com/life-sciences/en/red"}}
+          ]
+        },
+        {
+          "id": "contact-quote", "category": "contact",
+          "title": "How do I request a quote or talk to an expert?",
+          "alternatives": ["I want a quote", "How much does it cost", "Service pricing", "Talk to sales", "Contact the sales team", "I want someone to call me"],
+          "body": [
+            {"p": "You can leave your request in this conversation and an OCASA Life Sciences expert will contact you. Prices depend on each operation, so every quote is tailored."},
+            {"p": "We will ask for:"},
+            {"ul": ["Service of interest", "A short description of your need", "Country", "Company", "Name, email and phone"]},
+            {"link": {"text": "You can also use the contact form", "url": "https://ocasa.com/life-sciences/en/contacto"}}
+          ]
+        },
+        {
+          "id": "contact-jobs", "category": "contact",
+          "title": "I want to work at OCASA",
+          "alternatives": ["Job openings", "Send my CV", "Careers", "Jobs at OCASA"],
+          "body": [
+            {"p": "OCASA job openings are published on its careers portal."},
+            {"link": {"text": "Careers at OCASA", "url": "https://ocasa.factorialhr.com/"}}
+          ]
+        },
+        {
+          "id": "contact-news", "category": "contact",
+          "title": "OCASA Life Sciences news and events",
+          "alternatives": ["News", "Which events do you attend", "Latest updates"],
+          "body": [
+            {"p": "OCASA Life Sciences takes part in clinical research and pharma logistics industry events in the Americas, Europe and the United States. Updates are published in the News section."},
+            {"link": {"text": "See News", "url": "https://ocasa.com/life-sciences/en/noticias"}}
+          ]
+        },
+        {
+          "id": "b2c-tracking", "category": "b2c",
+          "title": "How do I track my shipment?",
+          "alternatives": ["Where is my package", "Shipment tracking", "Track a shipment", "Tracking number", "When will my order arrive"],
+          "body": [
+            {"p": "You can track your shipment with the tracking number on OCASA's tracking site."},
+            {"link": {"text": "Track your shipment", "url": "https://tracking.ocasa.com/TrackingClient"}}
+          ]
+        },
+        {
+          "id": "b2c-personal", "category": "b2c",
+          "title": "Questions or claims about a personal shipment",
+          "alternatives": ["I have a complaint", "My package did not arrive", "I want to file a claim", "Change delivery address", "Pick up a package at a branch"],
+          "body": [
+            {"p": "This channel is for pharmaceutical and life sciences companies. For personal shipments, please check your shipment status on the tracking site first."},
+            {"link": {"text": "Track your shipment", "url": "https://tracking.ocasa.com/TrackingClient"}},
+            {"p": "For other personal shipment matters, please visit OCASA's main website."},
+            {"link": {"text": "OCASA", "url": "https://www.ocasa.com"}}
+          ]
+        }
+      ]
+    }
+  ]
+}
